@@ -1,0 +1,267 @@
+[
+  {
+    "trip_id": "c6a82c6ea9a755a693627e49ddaea5e6",
+    "company": "keeta",
+    "rider": "aerox",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "dataset_session": "aerox_AN_0_2",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": []
+  },
+  {
+    "trip_id": "7582d1e610b657be8888ad20bd5209a7",
+    "company": "keeta",
+    "rider": "aerox",
+    "pickup": "Tahlia",
+    "destination": "Al Andalus",
+    "dataset_session": "aerox_AA_20_1",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": [
+      "Sudden Acceleration"
+    ]
+  },
+  {
+    "trip_id": "543629756ca0568aa1ea3e35e3ff2e7a",
+    "company": "keeta",
+    "rider": "aerox",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "dataset_session": "aerox_DA_40_1",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": [
+      "Harsh Braking"
+    ]
+  },
+  {
+    "trip_id": "d653b86d26155477949b627f267a6984",
+    "company": "jahez",
+    "rider": "scoopy",
+    "pickup": "Al Balad",
+    "destination": "Al Rawdah",
+    "dataset_session": "scoopy_DN_20_1",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": []
+  },
+  {
+    "trip_id": "f94a260f049f592dba68943071784e9e",
+    "company": "jahez",
+    "rider": "scoopy",
+    "pickup": "Tahlia",
+    "destination": "Al Zahra",
+    "dataset_session": "scoopy_AA_0_3",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": [
+      "Sudden Acceleration"
+    ]
+  },
+  {
+    "trip_id": "cedd470da0e85bcca77e0320f0c66359",
+    "company": "jahez",
+    "rider": "scoopy",
+    "pickup": "Al Nahda",
+    "destination": "Al Khalidiyah",
+    "dataset_session": "scoopy_DA_40_1",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": [
+      "Harsh Braking"
+    ]
+  },
+  {
+    "trip_id": "e345e5cc734b5a0b88cffe405cd5d505",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Palestine St",
+    "destination": "Al Faisaliyah",
+    "dataset_session": "aerox_AN_20_2",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": []
+  },
+  {
+    "trip_id": "711bce791b73506d978032684cb65fb3",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Al Aziziyah",
+    "destination": "Al Marwah",
+    "dataset_session": null,
+    "gps": "simulated",
+    "speed": "synthetic",
+    "imu": "synthetic",
+    "kind": "imu_acceleration",
+    "expected": [
+      "Sudden Acceleration"
+    ]
+  },
+  {
+    "trip_id": "7cac7e552009525cb2fbb4cd4582aef9",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "dataset_session": "aerox_DN_40_2",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": []
+  },
+  {
+    "trip_id": "a8e5ccabfbc450cb8efb169199dc5b72",
+    "company": "hungerstation",
+    "rider": "mat",
+    "pickup": "Tahlia",
+    "destination": "Al Andalus",
+    "dataset_session": "scoopy_AN_20_2",
+    "gps": "simulated",
+    "speed": "source column at trip seconds 40..44; synthetic elsewhere",
+    "imu": "interpolated source vectors at replay seconds; not used for directional classification",
+    "kind": "recorded_speed_replay",
+    "expected": []
+  },
+  {
+    "trip_id": "99dc61a0ee9357a9b27025a0f7eac26d",
+    "company": "hungerstation",
+    "rider": "mat",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "dataset_session": null,
+    "gps": "simulated",
+    "speed": "synthetic",
+    "imu": "synthetic",
+    "kind": "imu_braking",
+    "expected": [
+      "Harsh Braking"
+    ]
+  },
+  {
+    "trip_id": "78151ba4598f5850a5462b54a53ddeae",
+    "company": "jahez",
+    "rider": "scenario",
+    "pickup": "Al Balad",
+    "destination": "Al Rawdah",
+    "dataset_session": null,
+    "gps": "simulated",
+    "speed": "synthetic",
+    "imu": "none",
+    "kind": "speeding",
+    "expected": [
+      "Speeding"
+    ]
+  },
+  {
+    "trip_id": "29cfeeb50e725c718723c00f5c0f73dd",
+    "company": "hungerstation",
+    "rider": "scenario",
+    "pickup": "Tahlia",
+    "destination": "Al Zahra",
+    "dataset_session": null,
+    "gps": "simulated",
+    "speed": "synthetic",
+    "imu": "none",
+    "kind": "deviation",
+    "expected": [
+      "Route Deviation"
+    ]
+  },
+  {
+    "trip_id": "00f98459aa8650c999cb29409793090d",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Palestine St",
+    "destination": "Al Faisaliyah",
+    "dataset_session": "mmc2_01",
+    "gps": "simulated",
+    "speed": "synthetic integration of processed X proxy",
+    "imu": "processed X proxy; direction not independently verified; conditional demo only",
+    "kind": "processed_research_imu_assumed_x",
+    "expected": [
+      "Harsh Braking"
+    ],
+    "source_excerpt_s": [
+      18,
+      25
+    ],
+    "source_rows": 350
+  },
+  {
+    "trip_id": "419e6ca2e5bd5558ad292d594f915c42",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Al Aziziyah",
+    "destination": "Al Marwah",
+    "dataset_session": "mmc2_02",
+    "gps": "simulated",
+    "speed": "synthetic integration of processed X proxy",
+    "imu": "processed X proxy; direction not independently verified; conditional demo only",
+    "kind": "processed_research_imu_assumed_x",
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "source_excerpt_s": [
+      14,
+      23
+    ],
+    "source_rows": 450
+  },
+  {
+    "trip_id": "cfe794db2e1e5f5b88357d8af434b687",
+    "company": "keeta",
+    "rider": "mmc",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "dataset_session": "mmc2_06",
+    "gps": "simulated",
+    "speed": "synthetic integration of processed X proxy",
+    "imu": "processed X proxy; direction not independently verified; conditional demo only",
+    "kind": "processed_research_imu_assumed_x",
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "source_excerpt_s": [
+      5,
+      9
+    ],
+    "source_rows": 200
+  },
+  {
+    "trip_id": "9b60a501f27056f6880559b81e1d8127",
+    "company": "hungerstation",
+    "rider": "mat",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "dataset_session": "mat_imu_lc",
+    "gps": "simulated",
+    "speed": "synthetic integration of processed X proxy",
+    "imu": "processed X proxy; direction not independently verified; conditional demo only",
+    "kind": "processed_research_imu_assumed_x",
+    "expected": [
+      "Harsh Braking"
+    ],
+    "source_excerpt_s": [
+      29,
+      35
+    ],
+    "source_rows": 300
+  }
+]

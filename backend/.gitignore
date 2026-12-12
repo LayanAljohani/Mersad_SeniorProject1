@@ -1,0 +1,25 @@
+# Local runtime, account data and generated dependencies
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-*
+private/
+logs/
+*.log
+node_modules/
+.dart_tool/
+build/
+DerivedData/
+*.mobileprovision
+*.p12
+*.p8
+*.pem
+data/

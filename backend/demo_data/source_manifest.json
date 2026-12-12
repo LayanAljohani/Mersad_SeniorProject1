@@ -1,0 +1,170 @@
+[
+  {
+    "file": "demo_data/imu/mat_imu_hg.csv",
+    "sha256": "e433772deb5310b3d6cb0054a52744f34183f78fa1ce8458f6af7f70ae97c788",
+    "rows": 6100,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/mat_imu_lc.csv",
+    "sha256": "fefcbfce3f6e2a9a4de192efbeb945eeb33735c35da174d974c504d64f519325",
+    "rows": 6100,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/mmc2_01.csv",
+    "sha256": "39496f86f20716b937fde326762cc8a23d7ef3bca9c01922f283ee6a5eb78caa",
+    "rows": 2397,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/mmc2_02.csv",
+    "sha256": "0eb559d647d15511a4becdfdc6d42ee3798c231be8c5958fac85788fa983e9b7",
+    "rows": 6916,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/mmc2_06.csv",
+    "sha256": "4385f6a6425946db2ad4ca1bf97ae9d49804bcfb48f531aa6f02a3b634059cb5",
+    "rows": 5575,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AA_0_1.csv",
+    "sha256": "727faede3b97be487962eef5311c6c3d47ce37c6fc752ebeb61f0c5bfbc9ed1b",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AA_20_3.csv",
+    "sha256": "9dd15ec9299e75482a79088eb7964b72bc656571f116b1e899ee0f35565a773d",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_0_2.csv",
+    "sha256": "6cb940bc164204197b7921f2aa60560a653e8510365a8cde8e02d1f75b8fea91",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_0_3.csv",
+    "sha256": "884fd710bec1c0213c6b3fc867cdd53cc2891355c4e79174d3c3d8d9396bb5c7",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_20_1.csv",
+    "sha256": "8382fa7aaaaa5ed4dc43c483e3b207da07171db1d15d870768d383d381a5c9b0",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DA_40_1.csv",
+    "sha256": "ed1ac470dd53c1f0caff0f306846e55a26e1dc21eacf447282e96ea444cd44e5",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DA_40_2.csv",
+    "sha256": "4a51bddcdfdf86aa6de90b33a282e301803f7296d35d7b12fef1088d9be82b73",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DN_20_1.csv",
+    "sha256": "5f7f761a2814d6a622cc8bc8e21a151e9f053c0bd900ecf2315e561e964f8af7",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DN_40_1.csv",
+    "sha256": "bf088f57be19d841e94455c42e3b2e67352c444ac8e93451ad47a1a4bfa6b971",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_L_2.csv",
+    "sha256": "9e51dc268237905b1b8a19d0cc5b1b2cfe56714e5fc8b05ce75384eb931b67a4",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_L_3.csv",
+    "sha256": "cabea55abd8ec6e385d237264dc12e917d7e27e25bb54a22fa5e109fdf9a6e08",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_R_1.csv",
+    "sha256": "2fe2313ae1f9990c5f0f60a9541d59f0ccc59dedb717f3fc3b8c998b757f014e",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AA_20_2.csv",
+    "sha256": "a0b32f17a12b9e71517c485fff6267de256782090ea161e26b232f068dd939f8",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_0_2.csv",
+    "sha256": "2fbea24d77511a9328585a524204732473123fc2f961a4b01e638eb16ff0dcba",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_0_3.csv",
+    "sha256": "ab7f00dc764197d62cdf544dcdc07411127a6340474a68152fc9b1928fcc0a7d",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_20_1.csv",
+    "sha256": "0edc7bd6753eac25564373977e2cfba9a5881bc6567a3f03de684254890a6e11",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DA_40_3.csv",
+    "sha256": "1f42f36ec38cfef775cd1669d0cdf620ff204686d06995b36721b0be768a17b6",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DN_20_1.csv",
+    "sha256": "08efbf0914d61da567dc5500aecd21182a34c4a35c6f55f1ffd75c57a0a57fd7",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DN_40_1.csv",
+    "sha256": "4324db389ddbe6a9d1a1cbce3f0a96f2b28d7f10a6bb4cae070176fae1e129ac",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLA_R_2.csv",
+    "sha256": "5cd011e8f8a5b99f976d1309e8891cfff9018d14a70aa4745ec107e4abd85c14",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLN_L_2.csv",
+    "sha256": "4d0c2c645e9c2028ba9a346207b3d7579811db8abc5aa8e5f10ea6880b3a6ba1",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLN_L_3.csv",
+    "sha256": "48fa601d8527ac683af73ba13714c3c9779a7d14745290ee9235fc13af392fd4",
+    "rows": 143,
+    "kind": "processed replay stream"
+  },
+  {
+    "file": "demo_data/source/Reckless_Data-main.zip",
+    "sha256": "5ae0f5366e1ecb5aa12c6976c71eddf8e5b35047ed0243ecc1676f47fa5e3d03",
+    "csv_count": 72,
+    "kind": "unaltered original archive"
+  }
+]

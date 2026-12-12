@@ -1,0 +1,206 @@
+{
+  "backend_tests": {
+    "command": "PYTHONPYCACHEPREFIX=/tmp/mersad-pycache MERSAD_DATA_DIR=../datasets .venv/bin/python -m pytest -q tests",
+    "passed": 60,
+    "failed": 0,
+    "duration_seconds": 5.59,
+    "log": "60 tests passed including public rider display ID/self and tenant regression",
+    "warning": "The installed Starlette release deprecates its httpx-based TestClient; requests and assertions passed."
+  },
+  "dataset_audit": {
+    "recordings": 11,
+    "normalized_sensor_rows": 1140201,
+    "non_sensor_xml_footer_rows_quarantined": 165,
+    "startup_zero_rows_preserved_and_flagged": 264,
+    "numeric_nonfinite_rows": 0,
+    "duplicate_timestamps": 0,
+    "backward_timestamps": 0,
+    "median_timestamp_interval_seconds": 0.001,
+    "live_riding_validation_performed": false,
+    "trained_classifier_accuracy_claimed": false
+  },
+  "serial_ownership": "Backend service owns physical USB serial after explicit firmware handoff; all automated test processes disable serial.",
+  "http_smoke_test": {
+    "result": "passed",
+    "host": "127.0.0.1",
+    "port": 18765,
+    "serial_disabled": true,
+    "separate_temporary_database": true,
+    "checked": [
+      "schema-v3 health",
+      "manager registration",
+      "authenticated 11-recording dataset manifest",
+      "tenant-scoped empty fleet positions"
+    ],
+    "server_stopped_after_test": true
+  },
+  "motion_window": {
+    "schema_version": 4,
+    "minimum_samples": 20,
+    "duration_ms": 1000,
+    "minimum_consecutive_over_4mps2_ms": 200,
+    "maximum_age_ms": 2500,
+    "timestamp": "Mapped completed window end from capture clock and unsigned ESP uptime delta",
+    "one_hz_snapshot_only_classification": false,
+    "physical_window_timestamp_validation": "Firmware hardware bench passed:46\u201348 gravity-removed samples per1000ms window; actual backend USB capture persisted12 windows."
+  },
+  "gps_epoch_tests": {
+    "passed": true,
+    "covers": [
+      "fully resolved hardware UTC preserved",
+      "receipt-age fallback marked explicitly",
+      "invalid epoch fallback",
+      "nonfinite time accuracy rejected"
+    ]
+  },
+  "live_usb_bench": {
+    "result": "passed",
+    "kind": "stationary USB bench capture; not a driving/speed/braking validation",
+    "trip_id": "3d955ad439a149a0ace9b9154189c508",
+    "stored_samples": 12,
+    "motion_window_counts": [
+      47,
+      47,
+      48,
+      47,
+      47,
+      47,
+      47,
+      47,
+      47,
+      47,
+      46,
+      46
+    ],
+    "valid_gps_samples": 0,
+    "events": 0,
+    "state": "completed",
+    "company_scope_verified": true,
+    "credentials_file": "/Users/mohamed/Library/Application Support/MERSAD/private/review-accounts.json",
+    "database": "/Users/mohamed/Library/Application Support/MERSAD/backend/data/mersad.sqlite3"
+  },
+  "stable_runtime_restart": {
+    "passed": true,
+    "schema_version": 9,
+    "dataset_count": 11,
+    "completed_trip_persisted": true,
+    "python_environment": "Library/Application Support/MERSAD/backend/.venv"
+  },
+  "ios_environment": {
+    "platform_install": "passed",
+    "runtime": "iOS18.4(22E238)",
+    "signature": "Verified",
+    "runtime_state": "Ready",
+    "paired_phone_os": "18.7.8",
+    "physical_phone_destination_available": true,
+    "generic_ios_device_destination_available": true,
+    "simulator_boot_performed": false,
+    "source_files_modified_for_environment_fix": false,
+    "whole_xcode_or_os_upgrade": false
+  },
+  "company_settings_reports": {
+    "schema_version": 6,
+    "six_report_types_all_three_formats_tested": true,
+    "pdf_arabic_visual_review": "passed",
+    "preferences_saved_not_email_delivery": true,
+    "password_change_rechecks_current_and_revokes_other_sessions": true,
+    "phone_and_public_rider_id_login_tested": true,
+    "private_identity_metadata_excluded_from_tenant_reports": true
+  },
+  "biometric_sign_in": {
+    "schema_version": 7,
+    "backend_tests_passed": 52,
+    "targeted_flutter_tests_passed": 16,
+    "credential_storage": "SHA256 server hash; native iOS Keychain protected envelope; no app-preference secret",
+    "password_rechecked_for_enrollment": true,
+    "expiry_role_owner_issuer_and_revoke_regressions": true,
+    "native_hardware_faceid_verified": false,
+    "native_usb_fallback_regression_passed": true,
+    "live_http_enroll_login_revoke_smoke_passed": true
+  },
+  "company_review": {
+    "schema_version": 8,
+    "new_manager_default": "pending",
+    "legacy_company_migration": "approved",
+    "client_can_approve": false,
+    "pending_workspace_and_join_blocked": true,
+    "operator_approval_audited_and_durable": true,
+    "external_registry_verification_claimed": false,
+    "smtp_configured": false,
+    "live_existing_review_account_still_approved": true,
+    "live_http_report_summary_passed": true
+  },
+  "auth_source_visual_review": {
+    "frames_manually_compared": 17,
+    "source_pass": "02-geometry-source-assets",
+    "typography_geometry_and_form_fixture_corrections_applied": true,
+    "filtered_decor_owners_3x": 5,
+    "native_text_inputs_actions_rasterized": false,
+    "next_capture_review_pending": false,
+    "pass03_auth_frames_captured": 17,
+    "native_font_antialiasing_residual": true
+  },
+  "source_auth_state_regressions": {
+    "passed": 13,
+    "failed": 0,
+    "duration_seconds": 1,
+    "tests": [
+      "profile rejection leaves stored values intact",
+      "successful canonical profile commit",
+      "late profile response after logout rejected",
+      "pending manager skips protected workspace",
+      "five biometric platform/owner/epoch/enrollment tests",
+      "native backend USB cannot masquerade as BLE",
+      "three binary report ownership/filter tests"
+    ],
+    "command": "flutter test --no-pub test/profile_company_state_test.dart test/biometric_signin_test.dart test/native_telemetry_test.dart test/export_report_test.dart",
+    "native_faceid_hardware_tested": false
+  },
+  "narrow_auth_regression": {
+    "passed": true,
+    "widths": [
+      320,
+      375,
+      414,
+      768,
+      1024
+    ],
+    "source1440_unchanged": true,
+    "control_inventory_unchanged": true
+  },
+  "profile_photo": {
+    "schema_version": 9,
+    "decoded_limit_bytes": 204800,
+    "canonical_storage": "metadata-free JPEG up to512px",
+    "self_only": true,
+    "tenant_reports_and_fleet_exclude_photo": true,
+    "malformed_and_oversized_rejected_atomically": true,
+    "actual_user_photo_selected_or_uploaded": false,
+    "live_self_get_new_field_and_legacy_approval_preserved": true,
+    "flutter_state_and_picker_tests_passed": 4,
+    "native_phpicker_hardware_selection_tested": false
+  },
+  "public_rider_display_id": {
+    "riders_trips_events_fleet_expose_public_rider_id": true,
+    "matches_self_login_id": true,
+    "internal_id_retained_for_lookup": true,
+    "other_tenant_exclusion_tested": true,
+    "live_http_self_rider_trip_match": true
+  },
+  "mdns_lan_endpoint": {
+    "api": "http://mhmds-macbook-air.local:8765",
+    "company_origin": "http://mhmds-macbook-air.local:8080",
+    "canonical_hostname": "mhmds-macbook-air.local",
+    "dhcp_address_at_verification": "192.168.100.241",
+    "os_resolution_and_http_health_passed": true,
+    "allowed_cors_preflight_passed": true,
+    "foreign_origin_rejected": true,
+    "authenticated_self_over_mdns_passed": true,
+    "active_trips_preserved": 1,
+    "private_tokens_unchanged": true,
+    "phone_side_new_build_reachability": "Parent verification pending",
+    "server_pid": 86162,
+    "caffeine_pid": 86163,
+    "caffeine_remaining_seconds": 5350
+  }
+}

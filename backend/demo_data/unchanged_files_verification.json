@@ -1,0 +1,247 @@
+[
+  {
+    "file": "analysis.py",
+    "sha256": "a071413cfbb1834637b50e089e3df524a0bfda0be0f118a25e957408b687a181",
+    "matches_previous": true
+  },
+  {
+    "file": "api-contract.json",
+    "sha256": "dfe8e694ed48682735e200d7ed04f33fbda31b8cc2b0dc1a6cf0a4e8b40cc8c8",
+    "matches_previous": true
+  },
+  {
+    "file": "app.py",
+    "sha256": "3b90bdd207e5cbb0a39f6d71222e03f75e292719cc2f9f332b49113d7010aa00",
+    "matches_previous": true
+  },
+  {
+    "file": "avatars.py",
+    "sha256": "2777b7f229d0729b38f1b4492e53050eebfec3b0909d78343777508892c5bd36",
+    "matches_previous": true
+  },
+  {
+    "file": "company_review.py",
+    "sha256": "350453d3e28601b3885d0211fb9cd2e5781f2180112cf9e8b54580c1bd227570",
+    "matches_previous": true
+  },
+  {
+    "file": "database/schema.sql",
+    "sha256": "621f470adab3c61b9f12d975da646b9361bc2e3c7799d0d5dc364570ebe2bb36",
+    "matches_previous": true
+  },
+  {
+    "file": "datasets.py",
+    "sha256": "a09766795ef63745a1c157a5d02157827289a2116107af97e9ef6d12c6db3e08",
+    "matches_previous": true
+  },
+  {
+    "file": "db.py",
+    "sha256": "8ee0ad179d0965519c1e8d960204a39e4cad9248c608bb2b7629a9ac57f08e09",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_adapter.py",
+    "sha256": "f1d9f30194a9e83da779354be62a16b7591b94c378e07297c9600c5e2ce4633c",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/mat_imu_hg.csv",
+    "sha256": "e433772deb5310b3d6cb0054a52744f34183f78fa1ce8458f6af7f70ae97c788",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/mat_imu_lc.csv",
+    "sha256": "fefcbfce3f6e2a9a4de192efbeb945eeb33735c35da174d974c504d64f519325",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/mmc2_01.csv",
+    "sha256": "39496f86f20716b937fde326762cc8a23d7ef3bca9c01922f283ee6a5eb78caa",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/mmc2_02.csv",
+    "sha256": "0eb559d647d15511a4becdfdc6d42ee3798c231be8c5958fac85788fa983e9b7",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/mmc2_06.csv",
+    "sha256": "4385f6a6425946db2ad4ca1bf97ae9d49804bcfb48f531aa6f02a3b634059cb5",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AA_0_1.csv",
+    "sha256": "727faede3b97be487962eef5311c6c3d47ce37c6fc752ebeb61f0c5bfbc9ed1b",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AA_20_3.csv",
+    "sha256": "9dd15ec9299e75482a79088eb7964b72bc656571f116b1e899ee0f35565a773d",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_0_2.csv",
+    "sha256": "6cb940bc164204197b7921f2aa60560a653e8510365a8cde8e02d1f75b8fea91",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_0_3.csv",
+    "sha256": "884fd710bec1c0213c6b3fc867cdd53cc2891355c4e79174d3c3d8d9396bb5c7",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_AN_20_1.csv",
+    "sha256": "8382fa7aaaaa5ed4dc43c483e3b207da07171db1d15d870768d383d381a5c9b0",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DA_40_1.csv",
+    "sha256": "ed1ac470dd53c1f0caff0f306846e55a26e1dc21eacf447282e96ea444cd44e5",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DA_40_2.csv",
+    "sha256": "4a51bddcdfdf86aa6de90b33a282e301803f7296d35d7b12fef1088d9be82b73",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DN_20_1.csv",
+    "sha256": "5f7f761a2814d6a622cc8bc8e21a151e9f053c0bd900ecf2315e561e964f8af7",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_DN_40_1.csv",
+    "sha256": "bf088f57be19d841e94455c42e3b2e67352c444ac8e93451ad47a1a4bfa6b971",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_L_2.csv",
+    "sha256": "9e51dc268237905b1b8a19d0cc5b1b2cfe56714e5fc8b05ce75384eb931b67a4",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_L_3.csv",
+    "sha256": "cabea55abd8ec6e385d237264dc12e917d7e27e25bb54a22fa5e109fdf9a6e08",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_aerox_PLN_R_1.csv",
+    "sha256": "2fe2313ae1f9990c5f0f60a9541d59f0ccc59dedb717f3fc3b8c998b757f014e",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AA_20_2.csv",
+    "sha256": "a0b32f17a12b9e71517c485fff6267de256782090ea161e26b232f068dd939f8",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_0_2.csv",
+    "sha256": "2fbea24d77511a9328585a524204732473123fc2f961a4b01e638eb16ff0dcba",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_0_3.csv",
+    "sha256": "ab7f00dc764197d62cdf544dcdc07411127a6340474a68152fc9b1928fcc0a7d",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_AN_20_1.csv",
+    "sha256": "0edc7bd6753eac25564373977e2cfba9a5881bc6567a3f03de684254890a6e11",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DA_40_3.csv",
+    "sha256": "1f42f36ec38cfef775cd1669d0cdf620ff204686d06995b36721b0be768a17b6",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DN_20_1.csv",
+    "sha256": "08efbf0914d61da567dc5500aecd21182a34c4a35c6f55f1ffd75c57a0a57fd7",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_DN_40_1.csv",
+    "sha256": "4324db389ddbe6a9d1a1cbce3f0a96f2b28d7f10a6bb4cae070176fae1e129ac",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLA_R_2.csv",
+    "sha256": "5cd011e8f8a5b99f976d1309e8891cfff9018d14a70aa4745ec107e4abd85c14",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLN_L_2.csv",
+    "sha256": "4d0c2c645e9c2028ba9a346207b3d7579811db8abc5aa8e5f10ea6880b3a6ba1",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/imu/reckless_scoopy_PLN_L_3.csv",
+    "sha256": "48fa601d8527ac683af73ba13714c3c9779a7d14745290ee9235fc13af392fd4",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_data/source/Reckless_Data-main.zip",
+    "sha256": "5ae0f5366e1ecb5aa12c6976c71eddf8e5b35047ed0243ecc1676f47fa5e3d03",
+    "matches_previous": true
+  },
+  {
+    "file": "demo_selection.py",
+    "sha256": "5dbee8cdb6f5070ccd8406035cd9409aa62ac9bbc18ad3c1c0e0730f0ba3a743",
+    "matches_previous": true
+  },
+  {
+    "file": "device.py",
+    "sha256": "688d7795f434bf8a7fcadfd85ddba3b0f74cbadbe8ec713fe462466f69d563b3",
+    "matches_previous": true
+  },
+  {
+    "file": "fonts/NotoSansArabic-OFL.txt",
+    "sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96",
+    "matches_previous": true
+  },
+  {
+    "file": "fonts/NotoSansArabic.ttf",
+    "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+    "matches_previous": true
+  },
+  {
+    "file": "fonts/provenance.json",
+    "sha256": "bfa34baaad6e5c7b18036adb3144932e1f310c5625fb4701ed6e8610a84b7002",
+    "matches_previous": true
+  },
+  {
+    "file": "gps_quality.py",
+    "sha256": "61660249294f5dbf15efe03a154d7f6c4fe242632b185758d4ee0573c6d1d15b",
+    "matches_previous": true
+  },
+  {
+    "file": "location.py",
+    "sha256": "98688cad6e5d3586946a266de59a568fc56166c18cc0e5b934df6443b1314543",
+    "matches_previous": true
+  },
+  {
+    "file": "models.py",
+    "sha256": "383929b0f58269265473bb8c289d5aefd666eac0baa151ca5717e6639a4354c6",
+    "matches_previous": true
+  },
+  {
+    "file": "phones.py",
+    "sha256": "6173eee6347eedffa3bc57efe0c14e7d5091817ae381ce58d3222226ec2b4a5d",
+    "matches_previous": true
+  },
+  {
+    "file": "reports.py",
+    "sha256": "e693ef5467fa3ede2d03ee71e80c58d7c8f5f665db536c27d03c7923bf6ca0b0",
+    "matches_previous": true
+  },
+  {
+    "file": "routing.py",
+    "sha256": "6c598809a7c6c7da20da6d00c96e664ce110a6d923f6c8e6ba9db9916090407e",
+    "matches_previous": true
+  },
+  {
+    "file": "starter_trips.json",
+    "sha256": "5c25d2f0fcf251b5cc2d1fdfaf261699fc9a27c0d6c0397b3683b4697fc46f0a",
+    "matches_previous": true
+  }
+]

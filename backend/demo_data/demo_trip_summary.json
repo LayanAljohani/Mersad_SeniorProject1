@@ -1,0 +1,338 @@
+[
+  {
+    "id": "a8e5ccabfbc450cb8efb169199dc5b72",
+    "pickup": "Tahlia",
+    "destination": "Al Andalus",
+    "state": "completed",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE04",
+    "samples": 475,
+    "event_types": [],
+    "events": 0,
+    "basis": "scoopy_AN_20_2",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "9b60a501f27056f6880559b81e1d8127",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "state": "completed",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE04",
+    "samples": 699,
+    "event_types": [
+      "Harsh Braking"
+    ],
+    "events": 1,
+    "basis": "mat_imu_lc",
+    "source_excerpt_s": [
+      29,
+      35
+    ]
+  },
+  {
+    "id": "99dc61a0ee9357a9b27025a0f7eac26d",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "state": "completed",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE04",
+    "samples": 702,
+    "event_types": [
+      "Harsh Braking"
+    ],
+    "events": 1,
+    "basis": "imu_braking",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "241c2fde77655c9a8ac55178aa0d9b3f",
+    "pickup": "Palestine St",
+    "destination": "Al Faisaliyah",
+    "state": "planned",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE04",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "29cfeeb50e725c718723c00f5c0f73dd",
+    "pickup": "Tahlia",
+    "destination": "Al Zahra",
+    "state": "completed",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE05",
+    "samples": 778,
+    "event_types": [
+      "Route Deviation",
+      "Route Deviation"
+    ],
+    "events": 2,
+    "basis": "deviation",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "ac828b27c7e4564bb8d217867fdea3b0",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "state": "planned",
+    "company": "HungerStation (Demo)",
+    "rider": "MRDE05",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "d653b86d26155477949b627f267a6984",
+    "pickup": "Al Balad",
+    "destination": "Al Rawdah",
+    "state": "completed",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE02",
+    "samples": 1145,
+    "event_types": [],
+    "events": 0,
+    "basis": "scoopy_DN_20_1",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "f94a260f049f592dba68943071784e9e",
+    "pickup": "Tahlia",
+    "destination": "Al Zahra",
+    "state": "completed",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE02",
+    "samples": 794,
+    "event_types": [
+      "Sudden Acceleration"
+    ],
+    "events": 1,
+    "basis": "scoopy_AA_0_3",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "cedd470da0e85bcca77e0320f0c66359",
+    "pickup": "Al Nahda",
+    "destination": "Al Khalidiyah",
+    "state": "completed",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE02",
+    "samples": 486,
+    "event_types": [
+      "Harsh Braking"
+    ],
+    "events": 1,
+    "basis": "scoopy_DA_40_1",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "e4f3326d71485120a87f992936273d6f",
+    "pickup": "Tahlia",
+    "destination": "Al Zahra",
+    "state": "planned",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE02",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "78151ba4598f5850a5462b54a53ddeae",
+    "pickup": "Al Balad",
+    "destination": "Al Rawdah",
+    "state": "completed",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE05",
+    "samples": 1124,
+    "event_types": [
+      "Speeding"
+    ],
+    "events": 1,
+    "basis": "speeding",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "5cd1c95ec5075204803f3d72dce6905e",
+    "pickup": "Al Aziziyah",
+    "destination": "Al Marwah",
+    "state": "planned",
+    "company": "Jahez (Demo)",
+    "rider": "MRDE05",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "c6a82c6ea9a755a693627e49ddaea5e6",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE01",
+    "samples": 325,
+    "event_types": [],
+    "events": 0,
+    "basis": "aerox_AN_0_2",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "7582d1e610b657be8888ad20bd5209a7",
+    "pickup": "Tahlia",
+    "destination": "Al Andalus",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE01",
+    "samples": 472,
+    "event_types": [
+      "Sudden Acceleration"
+    ],
+    "events": 1,
+    "basis": "aerox_AA_20_1",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "543629756ca0568aa1ea3e35e3ff2e7a",
+    "pickup": "Al Hamra",
+    "destination": "Al Shati",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE01",
+    "samples": 709,
+    "event_types": [
+      "Harsh Braking"
+    ],
+    "events": 1,
+    "basis": "aerox_DA_40_1",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "adfe1a28cd7c51418da8dcc41b6105a5",
+    "pickup": "Al Balad",
+    "destination": "Al Rawdah",
+    "state": "planned",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE01",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "e345e5cc734b5a0b88cffe405cd5d505",
+    "pickup": "Palestine St",
+    "destination": "Al Faisaliyah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 487,
+    "event_types": [],
+    "events": 0,
+    "basis": "aerox_AN_20_2",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "711bce791b73506d978032684cb65fb3",
+    "pickup": "Al Aziziyah",
+    "destination": "Al Marwah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 795,
+    "event_types": [
+      "Sudden Acceleration"
+    ],
+    "events": 1,
+    "basis": "imu_acceleration",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "00f98459aa8650c999cb29409793090d",
+    "pickup": "Palestine St",
+    "destination": "Al Faisaliyah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 489,
+    "event_types": [
+      "Harsh Braking"
+    ],
+    "events": 1,
+    "basis": "mmc2_01",
+    "source_excerpt_s": [
+      18,
+      25
+    ]
+  },
+  {
+    "id": "419e6ca2e5bd5558ad292d594f915c42",
+    "pickup": "Al Aziziyah",
+    "destination": "Al Marwah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 806,
+    "event_types": [
+      "Sudden Acceleration"
+    ],
+    "events": 1,
+    "basis": "mmc2_02",
+    "source_excerpt_s": [
+      14,
+      23
+    ]
+  },
+  {
+    "id": "7cac7e552009525cb2fbb4cd4582aef9",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 311,
+    "event_types": [],
+    "events": 0,
+    "basis": "aerox_DN_40_2",
+    "source_excerpt_s": null
+  },
+  {
+    "id": "cfe794db2e1e5f5b88357d8af434b687",
+    "pickup": "Al Rawdah",
+    "destination": "Al Salamah",
+    "state": "completed",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 319,
+    "event_types": [
+      "Sudden Acceleration"
+    ],
+    "events": 1,
+    "basis": "mmc2_06",
+    "source_excerpt_s": [
+      5,
+      9
+    ]
+  },
+  {
+    "id": "553219289cf7529d8daedbaa488cfe90",
+    "pickup": "Al Nahda",
+    "destination": "Al Khalidiyah",
+    "state": "planned",
+    "company": "Keeta (Demo)",
+    "rider": "MRDE03",
+    "samples": 0,
+    "event_types": [],
+    "events": 0,
+    "basis": "planned request",
+    "source_excerpt_s": null
+  }
+]

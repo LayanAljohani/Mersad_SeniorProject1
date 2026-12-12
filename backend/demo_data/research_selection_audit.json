@@ -1,0 +1,1521 @@
+[
+  {
+    "source": "mmc2_01",
+    "source_rows": 2397,
+    "duration_s": 47.92,
+    "axis_assumption": "+X",
+    "physical_axis_verified": false,
+    "full_stream_diagnostic_windows": [
+      {
+        "second": 21,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.54,
+          "duration_ms": 1000,
+          "window_start_ms": 21000,
+          "window_end_ms": 22000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 22,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.64,
+          "duration_ms": 1000,
+          "window_start_ms": 22000,
+          "window_end_ms": 23000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      }
+    ],
+    "selected_excerpts": [
+      {
+        "trip_id": "00f98459aa8650c999cb29409793090d",
+        "start_s": 18,
+        "end_s_exclusive": 25,
+        "expected": [
+          "Harsh Braking"
+        ]
+      }
+    ],
+    "selection_reason": "Selected positive, single-target demo excerpt"
+  },
+  {
+    "source": "mmc2_02",
+    "source_rows": 6916,
+    "duration_s": 138.301,
+    "axis_assumption": "+X",
+    "physical_axis_verified": false,
+    "full_stream_diagnostic_windows": [
+      {
+        "second": 18,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.51,
+          "duration_ms": 559,
+          "window_start_ms": 18000,
+          "window_end_ms": 19000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 21,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.44,
+          "duration_ms": 979,
+          "window_start_ms": 21000,
+          "window_end_ms": 22000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 22,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.43,
+          "duration_ms": 519,
+          "window_start_ms": 22000,
+          "window_end_ms": 23000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 24,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.47,
+          "duration_ms": 381,
+          "window_start_ms": 24000,
+          "window_end_ms": 25000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 30,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.21,
+          "duration_ms": 339,
+          "window_start_ms": 30000,
+          "window_end_ms": 31000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      }
+    ],
+    "selected_excerpts": [
+      {
+        "trip_id": "419e6ca2e5bd5558ad292d594f915c42",
+        "start_s": 14,
+        "end_s_exclusive": 23,
+        "expected": [
+          "Sudden Acceleration"
+        ]
+      }
+    ],
+    "selection_reason": "Selected positive, single-target demo excerpt"
+  },
+  {
+    "source": "mmc2_06",
+    "source_rows": 5575,
+    "duration_s": 111.481,
+    "axis_assumption": "+X",
+    "physical_axis_verified": false,
+    "full_stream_diagnostic_windows": [
+      {
+        "second": 6,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.11,
+          "duration_ms": 1000,
+          "window_start_ms": 6000,
+          "window_end_ms": 7000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 7,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 8.12,
+          "duration_ms": 1000,
+          "window_start_ms": 7000,
+          "window_end_ms": 8000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 8,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.77,
+          "duration_ms": 940,
+          "window_start_ms": 8000,
+          "window_end_ms": 9000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 9,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.4,
+          "duration_ms": 1000,
+          "window_start_ms": 9000,
+          "window_end_ms": 10000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 11,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 8.26,
+          "duration_ms": 1000,
+          "window_start_ms": 11000,
+          "window_end_ms": 12000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 12,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.3,
+          "duration_ms": 1000,
+          "window_start_ms": 12000,
+          "window_end_ms": 13000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 18,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.03,
+          "duration_ms": 1000,
+          "window_start_ms": 18000,
+          "window_end_ms": 19000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      }
+    ],
+    "selected_excerpts": [
+      {
+        "trip_id": "cfe794db2e1e5f5b88357d8af434b687",
+        "start_s": 5,
+        "end_s_exclusive": 9,
+        "expected": [
+          "Sudden Acceleration"
+        ]
+      }
+    ],
+    "selection_reason": "Selected positive, single-target demo excerpt"
+  },
+  {
+    "source": "mat_imu_lc",
+    "source_rows": 6100,
+    "duration_s": 121.9867,
+    "axis_assumption": "+X",
+    "physical_axis_verified": false,
+    "full_stream_diagnostic_windows": [
+      {
+        "second": 11,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.13,
+          "duration_ms": 639,
+          "window_start_ms": 11000,
+          "window_end_ms": 12000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 12,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.33,
+          "duration_ms": 1000,
+          "window_start_ms": 12000,
+          "window_end_ms": 13000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 13,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.14,
+          "duration_ms": 1000,
+          "window_start_ms": 13000,
+          "window_end_ms": 14000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 14,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.89,
+          "duration_ms": 1000,
+          "window_start_ms": 14000,
+          "window_end_ms": 15000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 15,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.48,
+          "duration_ms": 1000,
+          "window_start_ms": 15000,
+          "window_end_ms": 16000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 16,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.18,
+          "duration_ms": 1000,
+          "window_start_ms": 16000,
+          "window_end_ms": 17000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 21,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 3.7,
+          "duration_ms": 559,
+          "window_start_ms": 21000,
+          "window_end_ms": 22000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 22,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.83,
+          "duration_ms": 1000,
+          "window_start_ms": 22000,
+          "window_end_ms": 23000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 23,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.29,
+          "duration_ms": 1000,
+          "window_start_ms": 23000,
+          "window_end_ms": 24000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 24,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.14,
+          "duration_ms": 1000,
+          "window_start_ms": 24000,
+          "window_end_ms": 25000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 25,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.41,
+          "duration_ms": 1000,
+          "window_start_ms": 25000,
+          "window_end_ms": 26000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 26,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.43,
+          "duration_ms": 1000,
+          "window_start_ms": 26000,
+          "window_end_ms": 27000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 27,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.36,
+          "duration_ms": 1000,
+          "window_start_ms": 27000,
+          "window_end_ms": 28000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 28,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.9,
+          "duration_ms": 1000,
+          "window_start_ms": 28000,
+          "window_end_ms": 29000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 29,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.94,
+          "duration_ms": 1000,
+          "window_start_ms": 29000,
+          "window_end_ms": 30000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 31,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.06,
+          "duration_ms": 699,
+          "window_start_ms": 31000,
+          "window_end_ms": 32000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 32,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.38,
+          "duration_ms": 1000,
+          "window_start_ms": 32000,
+          "window_end_ms": 33000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 33,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.06,
+          "duration_ms": 1000,
+          "window_start_ms": 33000,
+          "window_end_ms": 34000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 41,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.16,
+          "duration_ms": 1000,
+          "window_start_ms": 41000,
+          "window_end_ms": 42000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 42,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.82,
+          "duration_ms": 1000,
+          "window_start_ms": 42000,
+          "window_end_ms": 43000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 44,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.72,
+          "duration_ms": 619,
+          "window_start_ms": 44000,
+          "window_end_ms": 45000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 45,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.92,
+          "duration_ms": 1000,
+          "window_start_ms": 45000,
+          "window_end_ms": 46000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 46,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.59,
+          "duration_ms": 1000,
+          "window_start_ms": 46000,
+          "window_end_ms": 47000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 47,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.03,
+          "duration_ms": 1000,
+          "window_start_ms": 47000,
+          "window_end_ms": 48000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 48,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.17,
+          "duration_ms": 1000,
+          "window_start_ms": 48000,
+          "window_end_ms": 49000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 49,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.71,
+          "duration_ms": 1000,
+          "window_start_ms": 49000,
+          "window_end_ms": 50000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 50,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.29,
+          "duration_ms": 1000,
+          "window_start_ms": 50000,
+          "window_end_ms": 51000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 51,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.92,
+          "duration_ms": 320,
+          "window_start_ms": 51000,
+          "window_end_ms": 52000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 53,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.24,
+          "duration_ms": 920,
+          "window_start_ms": 53000,
+          "window_end_ms": 54000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 54,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.5,
+          "duration_ms": 1000,
+          "window_start_ms": 54000,
+          "window_end_ms": 55000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 65,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.06,
+          "duration_ms": 1000,
+          "window_start_ms": 65000,
+          "window_end_ms": 66000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 66,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.99,
+          "duration_ms": 1000,
+          "window_start_ms": 66000,
+          "window_end_ms": 67000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 67,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.16,
+          "duration_ms": 1000,
+          "window_start_ms": 67000,
+          "window_end_ms": 68000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 68,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.09,
+          "duration_ms": 1000,
+          "window_start_ms": 68000,
+          "window_end_ms": 69000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 79,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.94,
+          "duration_ms": 1000,
+          "window_start_ms": 79000,
+          "window_end_ms": 80000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 80,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.73,
+          "duration_ms": 1000,
+          "window_start_ms": 80000,
+          "window_end_ms": 81000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 81,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 8.09,
+          "duration_ms": 1000,
+          "window_start_ms": 81000,
+          "window_end_ms": 82000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 82,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.57,
+          "duration_ms": 1000,
+          "window_start_ms": 82000,
+          "window_end_ms": 83000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 88,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.21,
+          "duration_ms": 660,
+          "window_start_ms": 88000,
+          "window_end_ms": 89000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 89,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.24,
+          "duration_ms": 1000,
+          "window_start_ms": 89000,
+          "window_end_ms": 90000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 90,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.88,
+          "duration_ms": 1000,
+          "window_start_ms": 90000,
+          "window_end_ms": 91000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 101,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.73,
+          "duration_ms": 800,
+          "window_start_ms": 101000,
+          "window_end_ms": 102000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 102,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.56,
+          "duration_ms": 1000,
+          "window_start_ms": 102000,
+          "window_end_ms": 103000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 103,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.12,
+          "duration_ms": 1000,
+          "window_start_ms": 103000,
+          "window_end_ms": 104000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      }
+    ],
+    "selected_excerpts": [
+      {
+        "trip_id": "9b60a501f27056f6880559b81e1d8127",
+        "start_s": 29,
+        "end_s_exclusive": 35,
+        "expected": [
+          "Harsh Braking"
+        ]
+      }
+    ],
+    "selection_reason": "Selected positive, single-target demo excerpt"
+  },
+  {
+    "source": "mat_imu_hg",
+    "source_rows": 6100,
+    "duration_s": 121.9891,
+    "axis_assumption": "+X",
+    "physical_axis_verified": false,
+    "full_stream_diagnostic_windows": [
+      {
+        "second": 11,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.64,
+          "duration_ms": 500,
+          "window_start_ms": 11000,
+          "window_end_ms": 12000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 12,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.15,
+          "duration_ms": 1000,
+          "window_start_ms": 12000,
+          "window_end_ms": 13000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 13,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.74,
+          "duration_ms": 1000,
+          "window_start_ms": 13000,
+          "window_end_ms": 14000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 14,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.7,
+          "duration_ms": 1000,
+          "window_start_ms": 14000,
+          "window_end_ms": 15000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 15,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.77,
+          "duration_ms": 1000,
+          "window_start_ms": 15000,
+          "window_end_ms": 16000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 16,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.71,
+          "duration_ms": 1000,
+          "window_start_ms": 16000,
+          "window_end_ms": 17000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 22,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.31,
+          "duration_ms": 1000,
+          "window_start_ms": 22000,
+          "window_end_ms": 23000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 23,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.57,
+          "duration_ms": 1000,
+          "window_start_ms": 23000,
+          "window_end_ms": 24000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 24,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.22,
+          "duration_ms": 1000,
+          "window_start_ms": 24000,
+          "window_end_ms": 25000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 25,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.28,
+          "duration_ms": 1000,
+          "window_start_ms": 25000,
+          "window_end_ms": 26000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 26,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.13,
+          "duration_ms": 1000,
+          "window_start_ms": 26000,
+          "window_end_ms": 27000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 27,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.56,
+          "duration_ms": 1000,
+          "window_start_ms": 27000,
+          "window_end_ms": 28000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 28,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 3.86,
+          "duration_ms": 1000,
+          "window_start_ms": 28000,
+          "window_end_ms": 29000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 29,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.63,
+          "duration_ms": 1000,
+          "window_start_ms": 29000,
+          "window_end_ms": 30000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 31,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.76,
+          "duration_ms": 960,
+          "window_start_ms": 31000,
+          "window_end_ms": 32000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 32,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.71,
+          "duration_ms": 1000,
+          "window_start_ms": 32000,
+          "window_end_ms": 33000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 33,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.61,
+          "duration_ms": 1000,
+          "window_start_ms": 33000,
+          "window_end_ms": 34000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 41,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.46,
+          "duration_ms": 780,
+          "window_start_ms": 41000,
+          "window_end_ms": 42000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 42,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.2,
+          "duration_ms": 1000,
+          "window_start_ms": 42000,
+          "window_end_ms": 43000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 45,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.11,
+          "duration_ms": 1000,
+          "window_start_ms": 45000,
+          "window_end_ms": 46000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 46,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 3.97,
+          "duration_ms": 1000,
+          "window_start_ms": 46000,
+          "window_end_ms": 47000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 47,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.06,
+          "duration_ms": 1000,
+          "window_start_ms": 47000,
+          "window_end_ms": 48000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 48,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.9,
+          "duration_ms": 340,
+          "window_start_ms": 48000,
+          "window_end_ms": 49000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 49,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.28,
+          "duration_ms": 1000,
+          "window_start_ms": 49000,
+          "window_end_ms": 50000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 50,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.73,
+          "duration_ms": 1000,
+          "window_start_ms": 50000,
+          "window_end_ms": 51000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 51,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.6,
+          "duration_ms": 700,
+          "window_start_ms": 51000,
+          "window_end_ms": 52000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 52,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.32,
+          "duration_ms": 440,
+          "window_start_ms": 52000,
+          "window_end_ms": 53000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 53,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.47,
+          "duration_ms": 1000,
+          "window_start_ms": 53000,
+          "window_end_ms": 54000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 54,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.53,
+          "duration_ms": 1000,
+          "window_start_ms": 54000,
+          "window_end_ms": 55000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 65,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.72,
+          "duration_ms": 740,
+          "window_start_ms": 65000,
+          "window_end_ms": 66000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 66,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.33,
+          "duration_ms": 1000,
+          "window_start_ms": 66000,
+          "window_end_ms": 67000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 67,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.65,
+          "duration_ms": 1000,
+          "window_start_ms": 67000,
+          "window_end_ms": 68000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 68,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.33,
+          "duration_ms": 961,
+          "window_start_ms": 68000,
+          "window_end_ms": 69000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 79,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.52,
+          "duration_ms": 560,
+          "window_start_ms": 79000,
+          "window_end_ms": 80000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 80,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 7.22,
+          "duration_ms": 1000,
+          "window_start_ms": 80000,
+          "window_end_ms": 81000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 81,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 6.97,
+          "duration_ms": 1000,
+          "window_start_ms": 81000,
+          "window_end_ms": 82000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 82,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.66,
+          "duration_ms": 1000,
+          "window_start_ms": 82000,
+          "window_end_ms": 83000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 89,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.48,
+          "duration_ms": 1000,
+          "window_start_ms": 89000,
+          "window_end_ms": 90000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 90,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.78,
+          "duration_ms": 1000,
+          "window_start_ms": 90000,
+          "window_end_ms": 91000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 92,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.1,
+          "duration_ms": 620,
+          "window_start_ms": 92000,
+          "window_end_ms": 93000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 93,
+        "kind": "Harsh Braking",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.98,
+          "duration_ms": 440,
+          "window_start_ms": 93000,
+          "window_end_ms": 94000,
+          "sample_count": 50,
+          "threshold_mps2": 4.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 101,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.88,
+          "duration_ms": 560,
+          "window_start_ms": 101000,
+          "window_end_ms": 102000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 102,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 5.85,
+          "duration_ms": 1000,
+          "window_start_ms": 102000,
+          "window_end_ms": 103000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      },
+      {
+        "second": 103,
+        "kind": "Sudden Acceleration",
+        "evidence": {
+          "source": "imu_directional_window",
+          "peak_mps2": 4.97,
+          "duration_ms": 1000,
+          "window_start_ms": 103000,
+          "window_end_ms": 104000,
+          "sample_count": 50,
+          "threshold_mps2": 3.0,
+          "min_duration_ms": 300
+        }
+      }
+    ],
+    "selected_excerpts": [],
+    "selection_reason": "MAT alternate sensor channel not treated as a separate ride"
+  }
+]

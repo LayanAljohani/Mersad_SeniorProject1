@@ -1,0 +1,1257 @@
+[
+  {
+    "session": "aerox_AA_0_1",
+    "source_file": "Reckless_Data-main/aerox/AA_0_1.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AA_0_2",
+    "source_file": "Reckless_Data-main/aerox/AA_0_2.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AA_0_3",
+    "source_file": "Reckless_Data-main/aerox/AA_0_3.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AA_20_1",
+    "source_file": "Reckless_Data-main/aerox/AA_20_1.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Sudden Acceleration",
+        "acceleration_mps2": 3.96,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "aerox_AA_20_2",
+    "source_file": "Reckless_Data-main/aerox/AA_20_2.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Sudden Acceleration",
+        "acceleration_mps2": 3.12,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AA_20_3",
+    "source_file": "Reckless_Data-main/aerox/AA_20_3.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AN_0_1",
+    "source_file": "Reckless_Data-main/aerox/AN_0_1.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AN_0_2",
+    "source_file": "Reckless_Data-main/aerox/AN_0_2.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "aerox_AN_0_3",
+    "source_file": "Reckless_Data-main/aerox/AN_0_3.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "source": "imu_directional_window",
+        "peak_mps2": 12.26,
+        "duration_ms": 348,
+        "window_start_ms": 2000,
+        "window_end_ms": 3000,
+        "sample_count": 28,
+        "threshold_mps2": 4.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AN_20_1",
+    "source_file": "Reckless_Data-main/aerox/AN_20_1.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_AN_20_2",
+    "source_file": "Reckless_Data-main/aerox/AN_20_2.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "aerox_AN_20_3",
+    "source_file": "Reckless_Data-main/aerox/AN_20_3.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DA_20_1",
+    "source_file": "Reckless_Data-main/aerox/DA_20_1.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DA_20_2",
+    "source_file": "Reckless_Data-main/aerox/DA_20_2.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DA_20_3",
+    "source_file": "Reckless_Data-main/aerox/DA_20_3.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -3.19,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DA_40_1",
+    "source_file": "Reckless_Data-main/aerox/DA_40_1.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -4.03,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      },
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -3.28,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "aerox_DA_40_2",
+    "source_file": "Reckless_Data-main/aerox/DA_40_2.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -4.21,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      },
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -4.21,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DA_40_3",
+    "source_file": "Reckless_Data-main/aerox/DA_40_3.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -4.65,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      },
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -4.65,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DN_20_1",
+    "source_file": "Reckless_Data-main/aerox/DN_20_1.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DN_20_2",
+    "source_file": "Reckless_Data-main/aerox/DN_20_2.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DN_20_3",
+    "source_file": "Reckless_Data-main/aerox/DN_20_3.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DN_40_1",
+    "source_file": "Reckless_Data-main/aerox/DN_40_1.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 1,
+        "kind": "Sudden Acceleration",
+        "source": "imu_directional_window",
+        "peak_mps2": 16.6,
+        "duration_ms": 558,
+        "window_start_ms": 1000,
+        "window_end_ms": 2000,
+        "sample_count": 29,
+        "threshold_mps2": 3.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_DN_40_2",
+    "source_file": "Reckless_Data-main/aerox/DN_40_2.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "aerox_DN_40_3",
+    "source_file": "Reckless_Data-main/aerox/DN_40_3.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_L_1",
+    "source_file": "Reckless_Data-main/aerox/PLA_L_1.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_L_2",
+    "source_file": "Reckless_Data-main/aerox/PLA_L_2.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_L_3",
+    "source_file": "Reckless_Data-main/aerox/PLA_L_3.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_R_1",
+    "source_file": "Reckless_Data-main/aerox/PLA_R_1.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_R_2",
+    "source_file": "Reckless_Data-main/aerox/PLA_R_2.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLA_R_3",
+    "source_file": "Reckless_Data-main/aerox/PLA_R_3.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_L_1",
+    "source_file": "Reckless_Data-main/aerox/PLN_L_1.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_L_2",
+    "source_file": "Reckless_Data-main/aerox/PLN_L_2.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 2,
+        "kind": "Sudden Acceleration",
+        "source": "imu_directional_window",
+        "peak_mps2": 13.94,
+        "duration_ms": 348,
+        "window_start_ms": 2000,
+        "window_end_ms": 3000,
+        "sample_count": 28,
+        "threshold_mps2": 3.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_L_3",
+    "source_file": "Reckless_Data-main/aerox/PLN_L_3.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 2,
+        "kind": "Sudden Acceleration",
+        "source": "imu_directional_window",
+        "peak_mps2": 10.12,
+        "duration_ms": 314,
+        "window_start_ms": 2000,
+        "window_end_ms": 3000,
+        "sample_count": 28,
+        "threshold_mps2": 3.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_R_1",
+    "source_file": "Reckless_Data-main/aerox/PLN_R_1.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_R_2",
+    "source_file": "Reckless_Data-main/aerox/PLN_R_2.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "aerox_PLN_R_3",
+    "source_file": "Reckless_Data-main/aerox/PLN_R_3.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "source": "imu_directional_window",
+        "peak_mps2": 11.02,
+        "duration_ms": 313,
+        "window_start_ms": 2000,
+        "window_end_ms": 3000,
+        "sample_count": 28,
+        "threshold_mps2": 4.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AA_0_1",
+    "source_file": "Reckless_Data-main/scoopy/AA_0_1.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AA_0_2",
+    "source_file": "Reckless_Data-main/scoopy/AA_0_2.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AA_0_3",
+    "source_file": "Reckless_Data-main/scoopy/AA_0_3.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Sudden Acceleration",
+        "acceleration_mps2": 3.56,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      },
+      {
+        "second": 2,
+        "kind": "Sudden Acceleration",
+        "acceleration_mps2": 3.4,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "scoopy_AA_20_1",
+    "source_file": "Reckless_Data-main/scoopy/AA_20_1.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AA_20_2",
+    "source_file": "Reckless_Data-main/scoopy/AA_20_2.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AA_20_3",
+    "source_file": "Reckless_Data-main/scoopy/AA_20_3.csv",
+    "label": "AA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Sudden Acceleration"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AN_0_1",
+    "source_file": "Reckless_Data-main/scoopy/AN_0_1.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AN_0_2",
+    "source_file": "Reckless_Data-main/scoopy/AN_0_2.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AN_0_3",
+    "source_file": "Reckless_Data-main/scoopy/AN_0_3.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AN_20_1",
+    "source_file": "Reckless_Data-main/scoopy/AN_20_1.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_AN_20_2",
+    "source_file": "Reckless_Data-main/scoopy/AN_20_2.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "scoopy_AN_20_3",
+    "source_file": "Reckless_Data-main/scoopy/AN_20_3.csv",
+    "label": "AN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DA_20_1",
+    "source_file": "Reckless_Data-main/scoopy/DA_20_1.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DA_20_2",
+    "source_file": "Reckless_Data-main/scoopy/DA_20_2.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DA_20_3",
+    "source_file": "Reckless_Data-main/scoopy/DA_20_3.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DA_40_1",
+    "source_file": "Reckless_Data-main/scoopy/DA_40_1.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 1,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -3.54,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      },
+      {
+        "second": 2,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -3.14,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "scoopy_DA_40_2",
+    "source_file": "Reckless_Data-main/scoopy/DA_40_2.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [
+      {
+        "second": 4,
+        "kind": "Harsh Braking",
+        "acceleration_mps2": -3.34,
+        "source": "phone_gps",
+        "threshold_mps2": 3,
+        "measurement_interval_s": 1.0
+      }
+    ],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DA_40_3",
+    "source_file": "Reckless_Data-main/scoopy/DA_40_3.csv",
+    "label": "DA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [
+      "Harsh Braking"
+    ],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "speed replay differs from scenario label or has invalid rows",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DN_20_1",
+    "source_file": "Reckless_Data-main/scoopy/DN_20_1.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible",
+    "selected_for_demo": true
+  },
+  {
+    "session": "scoopy_DN_20_2",
+    "source_file": "Reckless_Data-main/scoopy/DN_20_2.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DN_20_3",
+    "source_file": "Reckless_Data-main/scoopy/DN_20_3.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DN_40_1",
+    "source_file": "Reckless_Data-main/scoopy/DN_40_1.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DN_40_2",
+    "source_file": "Reckless_Data-main/scoopy/DN_40_2.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_DN_40_3",
+    "source_file": "Reckless_Data-main/scoopy/DN_40_3.csv",
+    "label": "DN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": [],
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": true,
+    "reason": "eligible, not needed in small demo",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_L_1",
+    "source_file": "Reckless_Data-main/scoopy/PLA_L_1.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_L_2",
+    "source_file": "Reckless_Data-main/scoopy/PLA_L_2.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_L_3",
+    "source_file": "Reckless_Data-main/scoopy/PLA_L_3.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_R_1",
+    "source_file": "Reckless_Data-main/scoopy/PLA_R_1.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_R_2",
+    "source_file": "Reckless_Data-main/scoopy/PLA_R_2.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLA_R_3",
+    "source_file": "Reckless_Data-main/scoopy/PLA_R_3.csv",
+    "label": "PLA",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_L_1",
+    "source_file": "Reckless_Data-main/scoopy/PLN_L_1.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_L_2",
+    "source_file": "Reckless_Data-main/scoopy/PLN_L_2.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_L_3",
+    "source_file": "Reckless_Data-main/scoopy/PLN_L_3.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [
+      {
+        "second": 3,
+        "kind": "Harsh Braking",
+        "source": "imu_directional_window",
+        "peak_mps2": 8.18,
+        "duration_ms": 348,
+        "window_start_ms": 3000,
+        "window_end_ms": 4000,
+        "sample_count": 29,
+        "threshold_mps2": 4.0,
+        "min_duration_ms": 300
+      }
+    ],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_R_1",
+    "source_file": "Reckless_Data-main/scoopy/PLN_R_1.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_R_2",
+    "source_file": "Reckless_Data-main/scoopy/PLN_R_2.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  },
+  {
+    "session": "scoopy_PLN_R_3",
+    "source_file": "Reckless_Data-main/scoopy/PLN_R_3.csv",
+    "label": "PLN",
+    "source_rows": 143,
+    "valid_rows": 143,
+    "invalid_rows": 0,
+    "expected": null,
+    "speed_events": [],
+    "imu_x_diagnostic_events": [],
+    "eligible_for_speed_replay": false,
+    "reason": "lane-change not a target event",
+    "selected_for_demo": false
+  }
+]
